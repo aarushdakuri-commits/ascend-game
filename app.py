@@ -7,7 +7,7 @@ import time
 
 
 # 1. SETUP
-API_KEY = 'AIzaSyCd1npdo4mYKqWACOnu8juxv_87J6TJcQI'
+API_KEY = 'AQ.Ab8RN6IljPIBfRqqhZYDNaFRr-tp6sUwuGTZf_Zk9V-8H7R1wQ'
 client = genai.Client(api_key=API_KEY)
 
 st.set_page_config(page_title="ASCEND: Federal Command", layout="wide")
